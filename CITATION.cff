@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "BW-ECG-PRISM: Patient-Disjoint Multi-Family 12-Lead Clinical ECG Discrimination and Temperature Calibration on Official PhysioNet PTB-XL v1.0.3"
+message: "If you use the BW-ECG-PRISM verification suite, Fold-10 replay archive, or preprint, please cite this repository as below."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+    email: "theo@bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-ECG-PRISM"
+url: "https://bespokeworks.ai"
+license: MIT
+version: "1.0.3"
+date-released: "2026-12-26"
+keywords:
+  - ecg
+  - ptb-xl
+  - clinical-ai
+  - cardiology
+  - probability-calibration
+  - temperature-scaling
+  - biomedical-signal-processing
